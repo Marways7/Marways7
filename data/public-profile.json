@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T11:48:21+00:00",
+  "updated_at": "2026-12-08T13:28:00+00:00",
   "source": "https://api.github.com/users/Marways7/repos",
   "repositories": [
     {
@@ -49,6 +49,13 @@
       "html_url": "https://github.com/Marways7/cua_desktop_operator_skill",
       "language": "Python",
       "stargazers_count": 3,
+      "forks_count": 0
+    },
+    {
+      "name": "first-snow",
+      "html_url": "https://github.com/Marways7/first-snow",
+      "language": "HTML",
+      "stargazers_count": 1,
       "forks_count": 0
     },
     {
